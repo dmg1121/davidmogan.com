@@ -7,7 +7,8 @@
    "thumb": "img/p/hh-bullseye-a.jpg",
    "file": "video/hh-bullseye.mp4",
    "start": 1,
-   "preview": "video/p/hh-bullseye.mp4"
+   "preview": "video/p/hh-bullseye.mp4",
+   "credits": "Director & DOP: David Mogan"
   },
   {
    "id": "hh-peekaboo",
@@ -16,7 +17,8 @@
    "thumb": "img/p/hh-peekaboo-3.jpg",
    "file": "video/hh-peekaboo.mp4",
    "start": 1,
-   "preview": "video/p/hh-peekaboo.mp4"
+   "preview": "video/p/hh-peekaboo.mp4",
+   "credits": "Director & DOP: David Mogan"
   },
   {
    "id": "ing-alice",
@@ -25,7 +27,8 @@
    "thumb": "img/p/ing-alice-9.jpg",
    "file": "video/ing-alice.mp4",
    "start": 8,
-   "preview": "video/p/ing-alice.mp4"
+   "preview": "video/p/ing-alice.mp4",
+   "credits": "DOP: David Mogan"
   },
   {
    "id": "hh-workfun",
@@ -34,7 +37,8 @@
    "thumb": "img/p/hh-workfun-12.jpg",
    "file": "video/hh-workfun.mp4",
    "start": 1,
-   "preview": "video/p/hh-workfun.mp4"
+   "preview": "video/p/hh-workfun.mp4",
+   "credits": "Director & DOP: David Mogan"
   },
   {
    "id": "ing-hp",
@@ -43,7 +47,8 @@
    "thumb": "img/p/ing-hp-12.jpg",
    "file": "video/ing-hp.mp4",
    "start": 8,
-   "preview": "video/p/ing-hp.mp4"
+   "preview": "video/p/ing-hp.mp4",
+   "credits": "DOP: David Mogan"
   },
   {
    "id": "we-are-energy-we-are-rompetrol",
@@ -51,7 +56,8 @@
    "cat": "commercial",
    "youtube": "https://www.youtube.com/watch?v=gcSW0Gldh3I",
    "thumb": "img/rom-1.jpg",
-   "preview": "video/p/we-are-energy-we-are-rompetrol.mp4"
+   "preview": "video/p/we-are-energy-we-are-rompetrol.mp4",
+   "credits": "DOP: David Mogan"
   },
   {
    "id": "roxen-favourite-type",
@@ -227,7 +233,8 @@
    "title": "Bestjobs LIVE. Mai ușor să faci click cu viitorii tăi colegi!",
    "cat": "commercial",
    "youtube": "https://www.youtube.com/watch?v=SgCpIEHoNIU",
-   "preview": "video/p/bestjobs-live-mai-u-or-s-faci-click-cu-viitorii-t-i-colegi.mp4"
+   "preview": "video/p/bestjobs-live-mai-u-or-s-faci-click-cu-viitorii-t-i-colegi.mp4",
+   "credits": "DOP: David Mogan"
   },
   {
    "id": "bianca-tilici-x-liviuteodorescu-pe-val",
@@ -320,7 +327,8 @@
    "title": "Micutzudejun froolicios",
    "cat": "commercial",
    "youtube": "https://www.youtube.com/watch?v=TcDk2EDWttM",
-   "preview": "video/p/micutzudejun-froolicios.mp4"
+   "preview": "video/p/micutzudejun-froolicios.mp4",
+   "credits": "DOP: David Mogan"
   },
   {
    "id": "damian-brothers-x-delia-fa-ti-numarul",
@@ -492,7 +500,8 @@
    "title": "ContraceptM_3.  Metoda contraceptiva locala. Pentru femeile care decid singure.",
    "cat": "commercial",
    "youtube": "https://www.youtube.com/watch?v=ZNu0AUTo_ug",
-   "preview": "video/p/contraceptm-3-metoda-contraceptiva-locala-pentru-femeile-car.mp4"
+   "preview": "video/p/contraceptm-3-metoda-contraceptiva-locala-pentru-femeile-car.mp4",
+   "credits": "DOP: David Mogan"
   },
   {
    "id": "smiley-x-alexvelea-x-connect-r-doua-vorbe-n-plus",
@@ -522,5 +531,5 @@
   "killa-fonic-fvck",
   "delia-x-oana-matache-jimmy-samurai"
  ],
- "rev": 22
+ "rev": 23
 }
