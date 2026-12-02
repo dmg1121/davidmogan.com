@@ -5,13 +5,13 @@ const page = document.body.dataset.page;
 const LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname);
 
 const NAV = [['index.html', 'Selected work', 'selected'], ['commercials.html', 'Commercials', 'commercial'],
-  ['music-videos.html', 'Music Video', 'music-video'], ['stills.html', 'Stills', 'stills'], ['info.html', 'Info', 'info']];
+  ['music-videos.html', 'Music Video', 'music-video'], ['info.html', 'Info', 'info']];
 document.body.insertAdjacentHTML('afterbegin', `<header>
   <a class="logo" href="index.html"><span class="nm">David Mogan</span></a>
   <nav>${NAV.map(([h, t, k]) => `<a href="${h}"${k === page ? ' aria-current="page"' : ''}>${t}</a>`).join('')}
   <a class="ig" href="${IG}" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1.5" y="1.5" width="13" height="13" rx="4"/><circle cx="8" cy="8" r="3"/><circle cx="11.8" cy="4.2" r=".6" fill="currentColor" stroke="none"/></svg></a></nav>
 </header>`);
-document.body.insertAdjacentHTML('beforeend', `<footer><a href="mailto:${EMAIL}">${EMAIL}</a></footer>`);
+document.body.insertAdjacentHTML('beforeend', `<footer>${page === 'info' ? '' : `<a href="mailto:${EMAIL}">${EMAIL}</a>`}<p>© ${new Date().getFullYear()} David Mogan · DMG FILM</p></footer>`);
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const ytId = u => (String(u || '').match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/) || [])[1];

@@ -10,15 +10,6 @@
    "preview": "video/p/hh-bullseye.mp4"
   },
   {
-   "id": "ing-frodo",
-   "title": "“Episode 2” ING Fraudy Tales",
-   "cat": "commercial",
-   "thumb": "img/p/ing-frodo-12.jpg",
-   "file": "video/ing-frodo.mp4",
-   "start": 8,
-   "preview": "video/p/ing-frodo.mp4"
-  },
-  {
    "id": "hh-peekaboo",
    "title": "“Peek-a-Boo” Chio Hula Hoops",
    "cat": "commercial",
@@ -116,7 +107,15 @@
    "title": "COJO - DACĂ ȘTIAM feat. Aylin",
    "cat": "music-video",
    "youtube": "https://www.youtube.com/watch?v=M-hw7A2HJ-Y",
-   "preview": "video/p/cojo-dac-tiam-feat-aylin.mp4"
+   "preview": "video/p/cojo-dac-tiam-feat-aylin.mp4",
+   "thumb": "img/s/xnip2026-12-02-13-31-36-1.png"
+  },
+  {
+   "id": "antonia-hasta-luego",
+   "title": "ANTONIA - Hasta Luego",
+   "cat": "music-video",
+   "youtube": "https://www.youtube.com/watch?v=mk6g2ruGexU",
+   "preview": "video/p/antonia-hasta-luego.mp4"
   },
   {
    "id": "alina-eremia-x-andrei-banuta-iubirea-intr-un-om",
@@ -133,13 +132,6 @@
    "preview": "video/p/misha-miller-x-alexvelea-bam-bam.mp4"
   },
   {
-   "id": "antonia-hasta-luego",
-   "title": "ANTONIA - Hasta Luego",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=mk6g2ruGexU",
-   "preview": "video/p/antonia-hasta-luego.mp4"
-  },
-  {
    "id": "killa-fonic-fvck",
    "title": "Killa Fonic - FVCK",
    "cat": "music-video",
@@ -152,6 +144,13 @@
    "cat": "music-video",
    "youtube": "https://www.youtube.com/watch?v=6J67D_qaLvk",
    "preview": "video/p/hvnds-delia-suflet.mp4"
+  },
+  {
+   "id": "irina-rimes-sa-joace-fetele",
+   "title": "Irina Rimes - Sa joace fetele",
+   "cat": "music-video",
+   "youtube": "https://www.youtube.com/watch?v=nO-qLur08N0",
+   "preview": "video/p/irina-rimes-sa-joace-fetele.mp4"
   },
   {
    "id": "rares-x-tzanca-uraganu-regele-2",
@@ -175,13 +174,6 @@
    "preview": "video/p/raluka-lullaby.mp4"
   },
   {
-   "id": "irina-rimes-sa-joace-fetele",
-   "title": "Irina Rimes - Sa joace fetele",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=nO-qLur08N0",
-   "preview": "video/p/irina-rimes-sa-joace-fetele.mp4"
-  },
-  {
    "id": "rare-prea-t-n-r",
    "title": "rareș - Prea tânăr",
    "cat": "music-video",
@@ -196,20 +188,6 @@
    "preview": "video/p/misha-miller-bratele-tale.mp4"
   },
   {
-   "id": "holy-molly-x-m-g-l-iubirea-na-te-mon-tri",
-   "title": "Holy Molly x M.G.L. - Iubirea naște monștri",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=R2RlzK16v8Q",
-   "preview": "video/p/holy-molly-x-m-g-l-iubirea-na-te-mon-tri.mp4"
-  },
-  {
-   "id": "alina-eremia-x-killa-fonic-am-ales",
-   "title": "Alina Eremia x Killa Fonic - Am ales",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=kJnuI2f9UyI",
-   "preview": "video/p/alina-eremia-x-killa-fonic-am-ales.mp4"
-  },
-  {
    "id": "alex-velea-x-connect-r-x-smiley-a-a-ceva",
    "title": "Alex Velea x Connect-R x Smiley - Așa Ceva",
    "cat": "music-video",
@@ -217,18 +195,18 @@
    "preview": "video/p/alex-velea-x-connect-r-x-smiley-a-a-ceva.mp4"
   },
   {
-   "id": "bestjobs-live-mai-u-or-s-faci-click-cu-viitorii-t-i-colegi",
-   "title": "Bestjobs LIVE. Mai ușor să faci click cu viitorii tăi colegi!",
-   "cat": "commercial",
-   "youtube": "https://www.youtube.com/watch?v=SgCpIEHoNIU",
-   "preview": "video/p/bestjobs-live-mai-u-or-s-faci-click-cu-viitorii-t-i-colegi.mp4"
-  },
-  {
    "id": "minelli-x-guaynaa-rititi",
    "title": "Minelli x Guaynaa_  - RiTiTi",
    "cat": "music-video",
    "youtube": "https://www.youtube.com/watch?v=YoXLtBsexbg",
    "preview": "video/p/minelli-x-guaynaa-rititi.mp4"
+  },
+  {
+   "id": "bestjobs-live-mai-u-or-s-faci-click-cu-viitorii-t-i-colegi",
+   "title": "Bestjobs LIVE. Mai ușor să faci click cu viitorii tăi colegi!",
+   "cat": "commercial",
+   "youtube": "https://www.youtube.com/watch?v=SgCpIEHoNIU",
+   "preview": "video/p/bestjobs-live-mai-u-or-s-faci-click-cu-viitorii-t-i-colegi.mp4"
   },
   {
    "id": "bianca-tilici-x-liviuteodorescu-pe-val",
@@ -287,13 +265,6 @@
    "preview": "video/p/irina-rimes-cu-surorile.mp4"
   },
   {
-   "id": "raluka-acelasi-aer",
-   "title": "Raluka - Acelasi Aer",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=Fb9fE-ZJQgM",
-   "preview": "video/p/raluka-acelasi-aer.mp4"
-  },
-  {
    "id": "rares-bebelusul-x-tzanca-uraganu-regele",
    "title": "rares bebelusul x Tzanca Uraganu - REGELE",
    "cat": "music-video",
@@ -301,11 +272,11 @@
    "preview": "video/p/rares-bebelusul-x-tzanca-uraganu-regele.mp4"
   },
   {
-   "id": "911-cultura-nou",
-   "title": "911 - CULTURA NOUĂ",
+   "id": "alina-eremia-x-killa-fonic-am-ales",
+   "title": "Alina Eremia x Killa Fonic - Am ales",
    "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=koWzzIBhNXo",
-   "preview": "video/p/911-cultura-nou.mp4"
+   "youtube": "https://www.youtube.com/watch?v=kJnuI2f9UyI",
+   "preview": "video/p/alina-eremia-x-killa-fonic-am-ales.mp4"
   },
   {
    "id": "antonia-x-vescan-x-superliga-campionul-din-tine",
@@ -343,25 +314,11 @@
    "preview": "video/p/mario-fresh-si-ce-daca.mp4"
   },
   {
-   "id": "testat-purtat-aprobat-noua-colectie-primavara-vara-2025-otte",
-   "title": "TESTAT. PURTAT. APROBAT! Noua Colectie Primavara Vara 2025 - Otter Romania",
-   "cat": "commercial",
-   "youtube": "https://www.youtube.com/watch?v=-l7u49NZdGY",
-   "preview": "video/p/testat-purtat-aprobat-noua-colectie-primavara-vara-2025-otte.mp4"
-  },
-  {
    "id": "irina-rimes-neiubita-ta",
    "title": "Irina Rimes - Neiubita ta",
    "cat": "music-video",
    "youtube": "https://www.youtube.com/watch?v=aHgOctOfb-4",
    "preview": "video/p/irina-rimes-neiubita-ta.mp4"
-  },
-  {
-   "id": "ami-nostalgia",
-   "title": "AMI - Nostalgia",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=yEN4A-zR468",
-   "preview": "video/p/ami-nostalgia.mp4"
   },
   {
    "id": "hvnds-blood",
@@ -385,13 +342,6 @@
    "preview": "video/p/ami-x-noua-unspe-undeva.mp4"
   },
   {
-   "id": "alina-eremia-x-noua-unspe-cum-m",
-   "title": "Alina Eremia x NOUA UNSPE - CUM MĂ",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=W-HYt2EhPZ8",
-   "preview": "video/p/alina-eremia-x-noua-unspe-cum-m.mp4"
-  },
-  {
    "id": "delia-lololo",
    "title": "Delia - Lololo",
    "cat": "music-video",
@@ -403,21 +353,8 @@
    "title": "Alina Eremia x Connect-R - Supertare",
    "cat": "music-video",
    "youtube": "https://www.youtube.com/watch?v=cAdelIB9CQk",
-   "preview": "video/p/alina-eremia-x-connect-r-supertare.mp4"
-  },
-  {
-   "id": "liviu-teodorescu-indiferenta",
-   "title": "Liviu Teodorescu - Indiferenta",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=g-F4nVVxzNs",
-   "preview": "video/p/liviu-teodorescu-indiferenta.mp4"
-  },
-  {
-   "id": "andrei-ursu-tu-nu-vrei",
-   "title": "Andrei Ursu - Tu Nu Vrei",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=sd71lS5zWfk",
-   "preview": "video/p/andrei-ursu-tu-nu-vrei.mp4"
+   "preview": "video/p/alina-eremia-x-connect-r-supertare.mp4",
+   "thumb": "img/s/xnip2026-12-02-13-34-23.png"
   },
   {
    "id": "delia-x-erika-isac-ratat",
@@ -455,27 +392,6 @@
    "preview": "video/p/florianrus-pana-atunci.mp4"
   },
   {
-   "id": "holy-molly-x-lizot-sunday-night",
-   "title": "Holy Molly x LIZOT - Sunday Night",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=FZ6SfvwBYzQ",
-   "preview": "video/p/holy-molly-x-lizot-sunday-night.mp4"
-  },
-  {
-   "id": "hello-genera-ie-gryxx-spring-summer-2023-long-version",
-   "title": "Hello, generație GRYXX! - Spring Summer 2023 (long version)",
-   "cat": "commercial",
-   "youtube": "https://www.youtube.com/watch?v=HMKHHSt0Dxs",
-   "preview": "video/p/hello-genera-ie-gryxx-spring-summer-2023-long-version.mp4"
-  },
-  {
-   "id": "ami-fluturi",
-   "title": "AMI - Fluturi",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=AQXB9Y2KaTc",
-   "preview": "video/p/ami-fluturi.mp4"
-  },
-  {
    "id": "lidia-buble-draga-mea",
    "title": "Lidia Buble - Draga mea",
    "cat": "music-video",
@@ -483,18 +399,11 @@
    "preview": "video/p/lidia-buble-draga-mea.mp4"
   },
   {
-   "id": "alexia-monocrom",
-   "title": "Alexia - Monocrom",
+   "id": "andrei-ursu-tu-nu-vrei",
+   "title": "Andrei Ursu - Tu Nu Vrei",
    "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=pGwAR6L1vqg",
-   "preview": "video/p/alexia-monocrom.mp4"
-  },
-  {
-   "id": "rares-de-la-zero",
-   "title": "rares - De la zero",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=joOQNpOrEPs",
-   "preview": "video/p/rares-de-la-zero.mp4"
+   "youtube": "https://www.youtube.com/watch?v=sd71lS5zWfk",
+   "preview": "video/p/andrei-ursu-tu-nu-vrei.mp4"
   },
   {
    "id": "vanotek-feat-denitia-someone",
@@ -502,20 +411,6 @@
    "cat": "music-video",
    "youtube": "https://www.youtube.com/watch?v=GTgau_9f4aM",
    "preview": "video/p/vanotek-feat-denitia-someone.mp4"
-  },
-  {
-   "id": "karmen-scridge-808",
-   "title": "Karmen & Scridge - 808",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=HTG5R6VG9qI",
-   "preview": "video/p/karmen-scridge-808.mp4"
-  },
-  {
-   "id": "moza-kaliza-hardcore-feat-azteca",
-   "title": "MOZA KALIZA - Hardcore feat. AZTECA",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=r-HChMCMZi0",
-   "preview": "video/p/moza-kaliza-hardcore-feat-azteca.mp4"
   },
   {
    "id": "satra-b-e-n-z-x-rava-m-g-l-ou-ou",
@@ -532,13 +427,6 @@
    "preview": "video/p/killa-fonic-my-dog.mp4"
   },
   {
-   "id": "alexia-interstelar",
-   "title": "Alexia - Interstelar",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=zUqxUSuCoQQ",
-   "preview": "video/p/alexia-interstelar.mp4"
-  },
-  {
    "id": "sickotoy-said-and-done",
    "title": "SICKOTOY - Said and Done",
    "cat": "music-video",
@@ -553,123 +441,11 @@
    "preview": "video/p/roxen-x-selin-enemies.mp4"
   },
   {
-   "id": "nane-porsche",
-   "title": "NANE - PORSCHE 🏎️",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=E0E7B1tBgy0",
-   "preview": "video/p/nane-porsche.mp4"
-  },
-  {
-   "id": "andia-sfarsitul-lumii",
-   "title": "Andia - Sfarsitul Lumii",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=heo7bNDhn20",
-   "preview": "video/p/andia-sfarsitul-lumii.mp4"
-  },
-  {
-   "id": "florianrus-incet",
-   "title": "florianrus - Incet",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=VXTqbMsgVLY",
-   "preview": "video/p/florianrus-incet.mp4"
-  },
-  {
-   "id": "golani-feat-nane-shift-nosfe-amuly-2-americani-cartieru",
-   "title": "GOLANI feat. NANE, SHIFT, NOSFE, AMULY, 2 AMERICANI - Cartieru",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=P197jQy-idE",
-   "preview": "video/p/golani-feat-nane-shift-nosfe-amuly-2-americani-cartieru.mp4"
-  },
-  {
-   "id": "911-mary-jane-ft-rico888",
-   "title": "911 - MARY JANE ft. Rico888",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=5d3oUjiAvmA",
-   "preview": "video/p/911-mary-jane-ft-rico888.mp4"
-  },
-  {
-   "id": "smiley-killa-fonic-lasa-inima-sa-zbiere",
-   "title": "Smiley ❌ Killa Fonic - Lasa inima sa zbiere",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=s0uJ89mhSTI",
-   "preview": "video/p/smiley-killa-fonic-lasa-inima-sa-zbiere.mp4"
-  },
-  {
-   "id": "jo-iubirea-mea",
-   "title": "JO - Iubirea mea",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=Vl4shT2grec",
-   "preview": "video/p/jo-iubirea-mea.mp4"
-  },
-  {
-   "id": "lidia-buble-extrapolam",
-   "title": "Lidia Buble - Extrapolam",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=kcSITGBk-tk",
-   "preview": "video/p/lidia-buble-extrapolam.mp4"
-  },
-  {
-   "id": "killa-fonic-beetlejuice",
-   "title": "KILLA FONIC - BeetleJuice",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=MVl_xAvoK3M",
-   "preview": "video/p/killa-fonic-beetlejuice.mp4"
-  },
-  {
-   "id": "vunk-feat-lidia-buble-vino-du-te",
-   "title": "VUNK feat. Lidia Buble - Vino, du-te",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=NIiI9GJfUzA",
-   "preview": "video/p/vunk-feat-lidia-buble-vino-du-te.mp4"
-  },
-  {
-   "id": "havana-feat-yaar-kaiia-last-night",
-   "title": "Havana feat. Yaar & Kaiia -  Last Night",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=X9-gDQgbBdI",
-   "preview": "video/p/havana-feat-yaar-kaiia-last-night.mp4"
-  },
-  {
-   "id": "olivia-addams-x-florianrus-pana-imbatranim",
-   "title": "Olivia Addams x florianrus - Pana imbatranim",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=5BQ0r2hFNXI",
-   "preview": "video/p/olivia-addams-x-florianrus-pana-imbatranim.mp4"
-  },
-  {
-   "id": "tedi-s-turn-to-bear-right",
-   "title": "Tedi's Turn to Bear Right",
-   "cat": "commercial",
-   "youtube": "https://www.youtube.com/watch?v=kKv3Pi1hpE0",
-   "preview": "video/p/tedi-s-turn-to-bear-right.mp4"
-  },
-  {
-   "id": "bear-right-ursus-invited-to-pay-for-new-bear-sanctuary-in-ro",
-   "title": "BEAR RIGHT: Ursus Invited to Pay for New Bear Sanctuary in Romania",
-   "cat": "commercial",
-   "youtube": "https://www.youtube.com/watch?v=fzFGipzfzn8",
-   "preview": "video/p/bear-right-ursus-invited-to-pay-for-new-bear-sanctuary-in-ro.mp4"
-  },
-  {
-   "id": "bear-right-coccolino",
-   "title": "Bear Right, Coccolino",
-   "cat": "commercial",
-   "youtube": "https://www.youtube.com/watch?v=FKuUaW5WIKY",
-   "preview": "video/p/bear-right-coccolino.mp4"
-  },
-  {
    "id": "contraceptm-3-metoda-contraceptiva-locala-pentru-femeile-car",
    "title": "ContraceptM_3.  Metoda contraceptiva locala. Pentru femeile care decid singure.",
    "cat": "commercial",
    "youtube": "https://www.youtube.com/watch?v=ZNu0AUTo_ug",
    "preview": "video/p/contraceptm-3-metoda-contraceptiva-locala-pentru-femeile-car.mp4"
-  },
-  {
-   "id": "comand-pe-freshful-ro",
-   "title": "Comandă pe Freshful.ro",
-   "cat": "commercial",
-   "youtube": "https://www.youtube.com/watch?v=WIauGJM831E",
-   "preview": "video/p/comand-pe-freshful-ro.mp4"
   },
   {
    "id": "smiley-x-alexvelea-x-connect-r-doua-vorbe-n-plus",
@@ -699,5 +475,5 @@
   "killa-fonic-fvck",
   "delia-x-oana-matache-jimmy-samurai"
  ],
- "rev": 9
+ "rev": 14
 }

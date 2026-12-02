@@ -92,3 +92,4 @@ dialog{width:min(480px,calc(100vw - 32px))}.addf input,.addf select{width:100%;m
 .addf .thp{display:block;width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:4px;margin:4px 0}
 .addf label span{font-size:12px}
 .addf input[type=file]{padding:8px;min-height:0}
+footer p{margin-top:4px}
