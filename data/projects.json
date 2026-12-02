@@ -150,7 +150,8 @@
    "title": "Irina Rimes - Sa joace fetele",
    "cat": "music-video",
    "youtube": "https://www.youtube.com/watch?v=nO-qLur08N0",
-   "preview": "video/p/irina-rimes-sa-joace-fetele.mp4"
+   "preview": "video/p/irina-rimes-sa-joace-fetele.mp4",
+   "previewAt": 465
   },
   {
    "id": "rares-x-tzanca-uraganu-regele-2",
@@ -475,5 +476,5 @@
   "killa-fonic-fvck",
   "delia-x-oana-matache-jimmy-samurai"
  ],
- "rev": 14
+ "rev": 16
 }
