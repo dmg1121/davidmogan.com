@@ -3,6 +3,7 @@ const EMAIL = 'contact@davidmogan.com';
 const IG = 'https://www.instagram.com/davidmogan_/';
 const page = document.body.dataset.page;
 const LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname);
+const RENT_LIVE = true; // set true when dmg.rent is online, so the footer link never points to an empty page
 
 const NAV = [['index.html', 'Selected work', 'selected'], ['commercials.html', 'Commercials', 'commercial'],
   ['music-videos.html', 'Music Video', 'music-video'], ['info.html', 'Info', 'info']];
@@ -11,7 +12,7 @@ document.body.insertAdjacentHTML('afterbegin', `<header>
   <nav>${NAV.map(([h, t, k]) => `<a href="${h}"${k === page ? ' aria-current="page"' : ''}>${t}</a>`).join('')}
   <a class="ig" href="${IG}" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1.5" y="1.5" width="13" height="13" rx="4"/><circle cx="8" cy="8" r="3"/><circle cx="11.8" cy="4.2" r=".6" fill="currentColor" stroke="none"/></svg></a></nav>
 </header>`);
-document.body.insertAdjacentHTML('beforeend', `<footer>${page === 'info' ? '' : `<a href="mailto:${EMAIL}">${EMAIL}</a>`}<p>© ${new Date().getFullYear()} David Mogan · DMG FILM${LOCAL ? '' : ' · <button class="cklink" type="button">Cookies</button>'}</p></footer>`);
+document.body.insertAdjacentHTML('beforeend', `<footer>${page === 'info' ? '' : `<a href="mailto:${EMAIL}">${EMAIL}</a>`}<p>© ${new Date().getFullYear()} David Mogan · DMG FILM${LOCAL ? '' : ' · <button class="cklink" type="button">Cookies</button>'}</p>${RENT_LIVE ? '<p class="rent">Equipment rental: <a href="https://dmg.rent">dmg.rent</a></p>' : ''}</footer>`);
 
 // Microsoft Clarity (visits, heatmaps), live site only, loaded only after the visitor accepts (EU consent rules)
 const CLARITY = 'zmrhz74jln';
