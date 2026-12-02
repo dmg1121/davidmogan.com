@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://davidmogan.com/sitemap.xml

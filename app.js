@@ -51,7 +51,9 @@ const main = document.querySelector('main');
 const fail = () => { main.innerHTML = '<p class="empty">Could not load this page. Refresh to try again.</p>'; };
 
 // ---- grids ----
-const tileHTML = p => `<a class="tile" href="project.html?id=${encodeURIComponent(p.id)}" data-id="${esc(p.id)}">
+// live: the crawlable page publish.py builds in p/; local: the JS page, so projects added in edit mode open before publishing
+const projectURL = id => LOCAL ? `project.html?id=${encodeURIComponent(id)}` : `p/${encodeURIComponent(id)}.html`;
+const tileHTML = p => `<a class="tile" href="${projectURL(p.id)}" data-id="${esc(p.id)}">
   <img src="${esc(thumb(p))}" alt="" loading="lazy" onerror="if(!this.dataset.f&&this.src.includes('maxres')){this.dataset.f=1;this.src=this.src.replace('maxresdefault','hqdefault')}">
   <span class="tt">${esc(p.title)}</span></a>`;
 
@@ -150,7 +152,7 @@ let idleTimer;
 
 // ---- project page ----
 function renderProject({ projects }) {
-  const p = projects.find(x => x.id === new URLSearchParams(location.search).get('id'));
+  const p = projects.find(x => x.id === (new URLSearchParams(location.search).get('id') || decodeURIComponent(location.pathname.match(/\/p\/([^/]+?)(?:\.html)?$/)?.[1] || '')));
   if (!p) { main.innerHTML = '<p class="empty">Project not found. <a href="index.html">Back to Selected work</a></p>'; return; }
   document.title = `${p.title} | David Mogan`;
   const yt = ytId(p.youtube), vm = vimeoId(p.vimeo);
@@ -158,7 +160,7 @@ function renderProject({ projects }) {
     : yt ? `<iframe class="film" src="https://www.youtube-nocookie.com/embed/${yt}?rel=0" title="${esc(p.title)}" allow="fullscreen" allowfullscreen></iframe>`
     : vm ? `<iframe class="film" src="https://player.vimeo.com/video/${vm}" title="${esc(p.title)}" allow="fullscreen" allowfullscreen></iframe>` : '';
   const links = [p.youtube && `<a href="${esc(p.youtube)}" target="_blank" rel="noopener">YouTube</a>`, p.vimeo && `<a href="${esc(p.vimeo)}" target="_blank" rel="noopener">Vimeo</a>`].filter(Boolean);
-  main.innerHTML = `${player}<div class="cred"><b>${esc(p.title)}</b>${p.cat === 'music-video' ? 'Music video' : 'Commercial'}${p.year ? ', ' + esc(p.year) : ''}
+  main.innerHTML = `${player}<div class="cred"><h1>${esc(p.title)}</h1>${p.cat === 'music-video' ? 'Music video' : 'Commercial'}${p.year ? ', ' + esc(p.year) : ''}
     <p class="links">${links.length ? 'Watch on ' + links.join(' · ') : 'Distribution link coming soon'}</p>${creditsHTML(p.credits)}</div>`;
 }
 
