@@ -99,3 +99,6 @@ footer p{margin-top:4px}
 .ck button{font:inherit;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid #555;background:transparent;color:#fff;cursor:pointer}
 .ck .pri{background:#fff;color:#111;border-color:#fff}
 .cklink{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.credits{display:grid;grid-template-columns:max-content 1fr;gap:4px 24px;margin-top:20px;font-size:13px}
+.credits dt{color:var(--fg2)}.credits dd{color:var(--fg)}.credits .full{grid-column:1/-1}
+.addf textarea{font:inherit;font-size:15px;color:var(--fg);padding:10px;border:1px solid #c8c8c8;border-radius:6px;width:100%;resize:vertical}

@@ -159,7 +159,7 @@ function renderProject({ projects }) {
     : vm ? `<iframe class="film" src="https://player.vimeo.com/video/${vm}" title="${esc(p.title)}" allow="fullscreen" allowfullscreen></iframe>` : '';
   const links = [p.youtube && `<a href="${esc(p.youtube)}" target="_blank" rel="noopener">YouTube</a>`, p.vimeo && `<a href="${esc(p.vimeo)}" target="_blank" rel="noopener">Vimeo</a>`].filter(Boolean);
   main.innerHTML = `${player}<div class="cred"><b>${esc(p.title)}</b>${p.cat === 'music-video' ? 'Music video' : 'Commercial'}${p.year ? ', ' + esc(p.year) : ''}
-    <p class="links">${links.length ? 'Watch on ' + links.join(' · ') : 'Distribution link coming soon'}</p></div>`;
+    <p class="links">${links.length ? 'Watch on ' + links.join(' · ') : 'Distribution link coming soon'}</p>${creditsHTML(p.credits)}</div>`;
 }
 
 // ---- edit mode ----
@@ -220,6 +220,12 @@ function sortable(grid, ui) {
 const uploadImage = f => fetch(`/api/upload?name=${encodeURIComponent(f.name)}`, { method: 'POST', body: f })
   .then(r => r.ok ? r.json() : null).then(j => j?.path ?? null).catch(() => null);
 
+// credits: one "Role: Name" per line; a line without ":" shows as a plain line
+const creditsHTML = c => c?.trim() ? `<dl class="credits">${c.trim().split('\n').filter(l => l.trim()).map(l => {
+  const [role, ...name] = l.split(':');
+  return name.length ? `<dt>${esc(role.trim())}</dt><dd>${esc(name.join(':').trim())}</dd>` : `<dd class="full">${esc(l.trim())}</dd>`;
+}).join('')}</dl>` : '';
+console.assert(creditsHTML('Director: David Mogan\nDOP: A: B') === '<dl class="credits"><dt>Director</dt><dd>David Mogan</dd><dt>DOP</dt><dd>A: B</dd></dl>' && creditsHTML(' ') === '', 'creditsHTML');
 function projectDialog(p, { title, existing }) {
   return new Promise(resolve => {
     const d = document.createElement('dialog');
@@ -230,6 +236,7 @@ function projectDialog(p, { title, existing }) {
       <label>Year<input name="year" value="${esc(p.year)}" inputmode="numeric" placeholder="2025"></label>
       <label>YouTube link<input name="youtube" type="url" value="${esc(p.youtube)}" placeholder="https://www.youtube.com/watch?v=…"></label>
       <label>Vimeo link<input name="vimeo" type="url" value="${esc(p.vimeo)}" placeholder="https://vimeo.com/…"></label>
+      <label>Credits<textarea name="credits" rows="6" placeholder="Director: David Mogan&#10;DOP: …">${esc(p.credits)}</textarea><span>One per line, Role: Name</span></label>
       <label>Thumbnail${thumb(p) ? ` <img class="thp" src="${esc(thumb(p))}" alt="Current thumbnail">` : ''}<input name="thumbfile" type="file" accept="image/jpeg,image/png,image/webp"><span>Leave empty to keep the current one</span></label>
       <p class="err" role="alert"></p>
       <div class="row2"><button value="cancel" formnovalidate>Cancel</button><button value="ok" class="pri">Save</button></div></form>`;
@@ -240,7 +247,7 @@ function projectDialog(p, { title, existing }) {
       const f = Object.fromEntries(new FormData(e.target));
       if (f.existing) { out = { existing: f.existing }; return; }
       if (!f.title.trim() || !(ytId(f.youtube) || vimeoId(f.vimeo) || p.file)) { e.preventDefault(); d.querySelector('.err').textContent = 'Add a title and a YouTube or Vimeo link.'; return; }
-      out = { title: f.title.trim(), cat: f.cat, year: f.year.trim() || undefined, youtube: f.youtube.trim() || undefined, vimeo: f.vimeo.trim() || undefined };
+      out = { title: f.title.trim(), cat: f.cat, year: f.year.trim() || undefined, youtube: f.youtube.trim() || undefined, vimeo: f.vimeo.trim() || undefined, credits: f.credits?.trim() || undefined };
       if (f.thumbfile?.size) out.thumbFile = f.thumbfile;
     });
     d.addEventListener('close', async () => {
