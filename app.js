@@ -11,7 +11,35 @@ document.body.insertAdjacentHTML('afterbegin', `<header>
   <nav>${NAV.map(([h, t, k]) => `<a href="${h}"${k === page ? ' aria-current="page"' : ''}>${t}</a>`).join('')}
   <a class="ig" href="${IG}" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1.5" y="1.5" width="13" height="13" rx="4"/><circle cx="8" cy="8" r="3"/><circle cx="11.8" cy="4.2" r=".6" fill="currentColor" stroke="none"/></svg></a></nav>
 </header>`);
-document.body.insertAdjacentHTML('beforeend', `<footer>${page === 'info' ? '' : `<a href="mailto:${EMAIL}">${EMAIL}</a>`}<p>© ${new Date().getFullYear()} David Mogan · DMG FILM</p></footer>`);
+document.body.insertAdjacentHTML('beforeend', `<footer>${page === 'info' ? '' : `<a href="mailto:${EMAIL}">${EMAIL}</a>`}<p>© ${new Date().getFullYear()} David Mogan · DMG FILM${LOCAL ? '' : ' · <button class="cklink" type="button">Cookies</button>'}</p></footer>`);
+
+// Microsoft Clarity (visits, heatmaps), live site only, loaded only after the visitor accepts (EU consent rules)
+const CLARITY = 'zmrhz74jln';
+const choice = v => { try { return v === undefined ? localStorage.getItem('cookies') : localStorage.setItem('cookies', v); } catch { return null; } };
+function startClarity() {
+  window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+  clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://www.clarity.ms/tag/' + CLARITY;
+  document.head.append(s);
+}
+function cookieBar() {
+  document.querySelector('.ck')?.remove();
+  document.body.insertAdjacentHTML('beforeend', `<div class="ck" role="region" aria-label="Cookies"><p>This site uses cookies to see how visitors use it (Microsoft Clarity).</p><button data-v="no">Decline</button><button data-v="yes" class="pri">Accept</button></div>`);
+  document.querySelector('.ck').onclick = e => {
+    const v = e.target.dataset.v;
+    if (!v) return;
+    const was = choice();
+    choice(v);
+    document.querySelector('.ck').remove();
+    if (v === 'yes' && was !== 'yes') startClarity();
+    if (v === 'no' && was === 'yes') { clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' }); location.reload(); } // Clarity clears its cookies on denied
+  };
+}
+if (!LOCAL) {
+  if (choice() === 'yes') startClarity(); else if (choice() !== 'no') cookieBar();
+  document.querySelector('.cklink').onclick = cookieBar;
+}
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const ytId = u => (String(u || '').match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([\w-]{11})/) || [])[1];
