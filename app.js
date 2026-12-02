@@ -72,11 +72,13 @@ function ensureVideo(tile, p) { // created before the hover, so the first frames
   return v;
 }
 
+const FADE = 1500; // ms of the ease out, same as the .tile video transition in style.css
 function hoverPlay(tile, p, yes) {
   if (!p) return;
   if (yes) {
+    tile._leave = 0; // cancels a fade-out still running
     const v = ensureVideo(tile, p);
-    if (v) v.play().catch(() => {});
+    if (v) { v.playbackRate = 1; v.play().catch(() => {}); }
     else if (ytId(p.youtube) && !tile.querySelector('iframe')) { // no local clip: muted YouTube embed, removed on leave
       const id = ytId(p.youtube), f = document.createElement('iframe');
       f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&controls=0&loop=1&playlist=${id}&playsinline=1&start=${YT_START}&rel=0&enablejsapi=1&origin=${location.origin}`;
@@ -87,7 +89,18 @@ function hoverPlay(tile, p, yes) {
   } else {
     tile.classList.remove('on');
     tile.querySelector('iframe')?.remove();
-    tile.querySelector('video')?.pause();
+    const v = tile.querySelector('video');
+    if (!v) return;
+    // ease out: the clip slows down while it fades, then pauses
+    const t0 = tile._leave = performance.now();
+    const slow = now => {
+      if (tile._leave !== t0) return; // hovered again
+      const k = (now - t0) / FADE;
+      if (k >= 1) { v.pause(); v.playbackRate = 1; return; }
+      v.playbackRate = Math.max(.25, 1 - k * k);
+      requestAnimationFrame(slow);
+    };
+    requestAnimationFrame(slow);
   }
 }
 
@@ -99,11 +112,41 @@ function bindHover(grid, byId) {
   if (matchMedia('(hover: none)').matches) { // touch: local clips play while the tile is in view
     const io = new IntersectionObserver(es => es.forEach(e => clipSrc(byId(e.target.dataset.id)) && hoverPlay(e.target, byId(e.target.dataset.id), e.isIntersecting)), { threshold: .6 });
     tiles.forEach(t => io.observe(t));
-  } else tiles.forEach(t => {
-    t.onmouseenter = t.onfocus = () => !document.body.classList.contains('editing') && hoverPlay(t, byId(t.dataset.id), true);
-    t.onmouseleave = t.onblur = () => hoverPlay(t, byId(t.dataset.id), false);
-  });
+  } else {
+    // idle: after IDLE ms with no tile hovered, random tiles on screen play one after another until the mouse is on one
+    const shown = new Set();
+    const vis = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? shown.add(e.target) : shown.delete(e.target)), { threshold: .6 });
+    tiles.forEach(t => vis.observe(t));
+    let auto = null;
+    const played = new Set();
+    const stopAuto = () => {
+      clearTimeout(idleTimer);
+      if (auto) hoverPlay(auto, byId(auto.dataset.id), false);
+      auto = null;
+    };
+    const next = () => {
+      const prev = auto;
+      stopAuto();
+      // rounds: a tile plays again only after every tile on screen has had its turn
+      let pool = [...shown].filter(t => !played.has(t) && clipSrc(byId(t.dataset.id)));
+      if (!pool.length) { played.clear(); pool = [...shown].filter(t => t !== prev && clipSrc(byId(t.dataset.id))); }
+      if (pool.length && !document.hidden && !document.body.classList.contains('editing') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        auto = pool[Math.floor(Math.random() * pool.length)];
+        played.add(auto);
+        hoverPlay(auto, byId(auto.dataset.id), true);
+      }
+      idleTimer = setTimeout(next, AUTO_EACH);
+    };
+    clearTimeout(idleTimer); // the grid was redrawn: drop the old loop
+    idleTimer = setTimeout(next, IDLE);
+    tiles.forEach(t => {
+      t.onmouseenter = t.onfocus = () => { stopAuto(); if (!document.body.classList.contains('editing')) hoverPlay(t, byId(t.dataset.id), true); };
+      t.onmouseleave = t.onblur = () => { hoverPlay(t, byId(t.dataset.id), false); clearTimeout(idleTimer); idleTimer = setTimeout(next, IDLE); };
+    });
+  }
 }
+const IDLE = 5000, AUTO_EACH = 5000; // ms before the random play starts; how long each random clip plays
+let idleTimer;
 
 // ---- project page ----
 function renderProject({ projects }) {
