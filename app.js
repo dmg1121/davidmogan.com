@@ -223,10 +223,14 @@ function sortable(grid, ui) {
 const uploadImage = f => fetch(`/api/upload?name=${encodeURIComponent(f.name)}`, { method: 'POST', body: f })
   .then(r => r.ok ? r.json() : null).then(j => j?.path ?? null).catch(() => null);
 
+// "Name @handle" links the name to that Instagram profile; names are comma-separated (same rule in seo.py)
+const people = s => s.split(/(,\s*)/).map(x => { const m = x.match(/^(.*?)\s*@([A-Za-z0-9._]+)$/);
+  return m ? `<a href="https://www.instagram.com/${m[2]}/" target="_blank" rel="noopener">${esc(m[1] || '@' + m[2])}</a>` : esc(x); }).join('');
+console.assert(people('Ana Pop @ana.pop, Ion') === '<a href="https://www.instagram.com/ana.pop/" target="_blank" rel="noopener">Ana Pop</a>, Ion', 'people');
 // credits: one "Role: Name" per line; a line without ":" shows as a plain line
 const creditsHTML = c => c?.trim() ? `<dl class="credits">${c.trim().split('\n').filter(l => l.trim()).map(l => {
   const [role, ...name] = l.split(':');
-  return name.length ? `<dt>${esc(role.trim())}</dt><dd>${esc(name.join(':').trim())}</dd>` : `<dd class="full">${esc(l.trim())}</dd>`;
+  return name.length ? `<dt>${esc(role.trim())}</dt><dd>${people(name.join(':').trim())}</dd>` : `<dd class="full">${esc(l.trim())}</dd>`;
 }).join('')}</dl>` : '';
 console.assert(creditsHTML('Director: David Mogan\nDOP: A: B') === '<dl class="credits"><dt>Director</dt><dd>David Mogan</dd><dt>DOP</dt><dd>A: B</dd></dl>' && creditsHTML(' ') === '', 'creditsHTML');
 function projectDialog(p, { title, existing }) {
@@ -239,7 +243,7 @@ function projectDialog(p, { title, existing }) {
       <label>Year<input name="year" value="${esc(p.year)}" inputmode="numeric" placeholder="2025"></label>
       <label>YouTube link<input name="youtube" type="url" value="${esc(p.youtube)}" placeholder="https://www.youtube.com/watch?v=…"></label>
       <label>Vimeo link<input name="vimeo" type="url" value="${esc(p.vimeo)}" placeholder="https://vimeo.com/…"></label>
-      <label>Credits<textarea name="credits" rows="6" placeholder="Director: David Mogan&#10;DOP: …">${esc(p.credits)}</textarea><span>One per line, Role: Name</span></label>
+      <label>Credits<textarea name="credits" rows="6" placeholder="Director: David Mogan&#10;DOP: …">${esc(p.credits)}</textarea><span>One per line, Role: Name @instagram</span></label>
       <label>Thumbnail${thumb(p) ? ` <img class="thp" src="${esc(thumb(p))}" alt="Current thumbnail">` : ''}<input name="thumbfile" type="file" accept="image/jpeg,image/png,image/webp"><span>Leave empty to keep the current one</span></label>
       <p class="err" role="alert"></p>
       <div class="row2"><button value="cancel" formnovalidate>Cancel</button><button value="ok" class="pri">Save</button></div></form>`;
