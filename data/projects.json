@@ -8,7 +8,7 @@
    "file": "video/hh-bullseye.mp4",
    "start": 1,
    "preview": "video/p/hh-bullseye.mp4",
-   "credits": "Director (digital): David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nAgency: McCann România\nProduction: Family Film\nClient: Chio (Intersnack)",
+   "credits": "Director: David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nAgency: McCann România\nProduction: Family Film\nClient: Chio (Intersnack)\nMedia: Starcom Media\nDigital: Senior Interactive",
    "year": 2025
   },
   {
@@ -19,7 +19,7 @@
    "file": "video/hh-peekaboo.mp4",
    "start": 1,
    "preview": "video/p/hh-peekaboo.mp4",
-   "credits": "Director (digital): David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nAgency: McCann România\nProduction: Family Film\nClient: Chio (Intersnack)",
+   "credits": "Director: David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nAgency: McCann România\nProduction: Family Film\nClient: Chio (Intersnack)\nMedia: Starcom Media\nDigital: Senior Interactive",
    "year": 2025
   },
   {
@@ -30,7 +30,7 @@
    "file": "video/ing-alice.mp4",
    "start": 8,
    "preview": "video/p/ing-alice.mp4",
-   "credits": "DOP: David Mogan @davidmogan_\nProduction: iRonic Distors @ironicdistors, Luca's Art Film\nAgency: Jam Session Agency\nClient: ING @ingromania"
+   "credits": "DOP: David Mogan @davidmogan_\nDirector: iRonic Distors @ironicdistors\nProduction: Luca's Art Film\nAgency: Jam Session Agency\nClient: ING @ingromania"
   },
   {
    "id": "hh-workfun",
@@ -40,7 +40,7 @@
    "file": "video/hh-workfun.mp4",
    "start": 1,
    "preview": "video/p/hh-workfun.mp4",
-   "credits": "Director (digital): David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nAgency: McCann România\nProduction: Family Film\nClient: Chio (Intersnack)",
+   "credits": "Director: David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nAgency: McCann România\nProduction: Family Film\nClient: Chio (Intersnack)\nMedia: Starcom Media\nDigital: Senior Interactive",
    "year": 2025
   },
   {
@@ -51,7 +51,7 @@
    "file": "video/ing-hp.mp4",
    "start": 8,
    "preview": "video/p/ing-hp.mp4",
-   "credits": "DOP: David Mogan @davidmogan_\nProduction: iRonic Distors @ironicdistors, Luca's Art Film\nAgency: Jam Session Agency\nClient: ING @ingromania"
+   "credits": "DOP: David Mogan @davidmogan_\nDirector: iRonic Distors @ironicdistors\nProduction: Luca's Art Film\nAgency: Jam Session Agency\nClient: ING @ingromania"
   },
   {
    "id": "we-are-energy-we-are-rompetrol",
@@ -60,7 +60,7 @@
    "youtube": "https://www.youtube.com/watch?v=gcSW0Gldh3I",
    "thumb": "img/rom-1.jpg",
    "preview": "video/p/we-are-energy-we-are-rompetrol.mp4",
-   "credits": "DOP: David Mogan @davidmogan_\nClient: Rompetrol @rompetrol",
+   "credits": "Director: Dan Floroiu\nDOP: David Mogan @davidmogan_\nClient: Rompetrol @rompetrol",
    "published": "2025-04-15",
    "seconds": 41,
    "year": 2025
@@ -215,7 +215,7 @@
    "preview": "video/p/irina-rimes-sa-joace-fetele-6b100797.mp4",
    "previewAt": 85,
    "thumb": "https://i.ytimg.com/vi/nO-qLur08N0/maxresdefault.jpg",
-   "credits": "Artist: Irina Rimes @irinarimes\nWritten & Directed by: Valentina Rimes\nOn-set Director & DOP: David Mogan @davidmogan_\nCo-director: Irina Rimes @irinarimes, David Goldcher, Iustina Duta\nEdit: David Mogan @davidmogan_, Andra Marta\nExecutive Producer: Liviu Meşină\nCasting Manager: Olga Sokolova\n2nd Camera Operator: Tudor Popa\n1st AC: Adrian Tincu\nCostume: Lilia Ixari\nTransport: Dorin Dominte\nBest Boy: Sergiu Lungu\nEquipment: BRO Rent\nMake-Up & Hair: Alex Ifimov @alexifi\nStyling: Irina Rimes @irinarimes\nLabel: Global Records @globalrecords",
+   "credits": "Artist: Irina Rimes @irinarimes\nWritten & Directed by: Valentina Rimes\nOn-set Director & DOP: David Mogan @davidmogan_\nCo-director: David Mogan @davidmogan_, Irina Rimes @irinarimes, David Goldcher, Iustina Duta\nEdit: David Mogan @davidmogan_, Andra Marta\nExecutive Producer: Liviu Meşină\nCasting Manager: Olga Sokolova\n2nd Camera Operator: Tudor Popa\n1st AC: Adrian Tincu\nCostume: Lilia Ixari\nTransport: Dorin Dominte\nBest Boy: Sergiu Lungu\nEquipment: BRO Rent\nMake-Up & Hair: Alex Ifimov @alexifi\nStyling: Irina Rimes @irinarimes\nLabel: Global Records @globalrecords",
    "published": "2025-06-24",
    "seconds": 186,
    "year": 2025
@@ -237,7 +237,7 @@
    "cat": "music-video",
    "youtube": "https://www.youtube.com/watch?v=E2uEwmQHmpY",
    "preview": "video/p/mario-ultima.mp4",
-   "credits": "Artist: Mario @mariofresh\nDOP: David Mogan @davidmogan_\nEdit: David Mogan @davidmogan_\nProduction: Loops Production @loopsproduction\nLabel: Global Records @globalrecords",
+   "credits": "Artist: Mario @mariofresh\nDirector: David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nEdit: David Mogan @davidmogan_\nProduction: Loops Production @loopsproduction\nLabel: Global Records @globalrecords",
    "published": "2025-03-28",
    "seconds": 163,
    "year": 2025
@@ -303,7 +303,7 @@
    "cat": "commercial",
    "youtube": "https://www.youtube.com/watch?v=SgCpIEHoNIU",
    "preview": "video/p/bestjobs-live-mai-u-or-s-faci-click-cu-viitorii-t-i-colegi.mp4",
-   "credits": "DOP: David Mogan @davidmogan_\nClient: bestjobs @bestjobs.eu",
+   "credits": "Director: iRonic Distors @ironicdistors\nDOP: David Mogan @davidmogan_\nClient: bestjobs @bestjobs.eu",
    "published": "2024-02-01",
    "seconds": 30,
    "year": 2024
@@ -645,7 +645,7 @@
    "cat": "music-video",
    "youtube": "https://www.youtube.com/watch?v=-zjhzu6j4Fk",
    "preview": "video/p/killa-fonic-my-dog.mp4",
-   "credits": "Artist: Killa Fonic @killafonic\nDirector: Killa Fonic @killafonic\nDOP: David Mogan @davidmogan_\nEdit: David Mogan @davidmogan_\nProduction: Alex Toder @alextoaderr, Alex Shau\nCamera: Victor Acsani @victor_acsani, Alex Soare, Stanislav\nGrip & Electric: GFS Studio\nCast: Deniel Stanciucu, Raluca Err, Alexandru Matei, Alex Toader @alextoaderr\nLabel: Global Records @globalrecords",
+   "credits": "Artist: Killa Fonic @killafonic\nDirector: David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nEdit: David Mogan @davidmogan_\nProduction: Alex Toder @alextoaderr, Alex Shau\nCamera: Victor Acsani @victor_acsani, Alex Soare, Stanislav\nGrip & Electric: GFS Studio\nCast: Deniel Stanciucu, Raluca Err, Alexandru Matei, Alex Toader @alextoaderr\nLabel: Global Records @globalrecords",
    "published": "2021-12-17",
    "seconds": 131,
    "year": 2021
@@ -715,5 +715,5 @@
   "killa-fonic-fvck",
   "delia-x-oana-matache-jimmy-samurai"
  ],
- "rev": 24
+ "rev": 25
 }
