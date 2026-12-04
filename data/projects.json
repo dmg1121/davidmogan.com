@@ -66,6 +66,29 @@
    "year": 2025
   },
   {
+   "id": "nrp-time-machine",
+   "title": "“Time Machine VI” NotRainProof",
+   "cat": "commercial",
+   "file": "video/nrp-time-machine.mp4",
+   "start": 3,
+   "year": 2023,
+   "credits": "Director: SAN @sanpalton\nDOP: David Mogan @davidmogan_\nGuest: Vlad Crudu @_vladcrudu\nFocus Puller: Mihai Schiopu @mitaelgrande\nMusic: Vanotek @vanotek\nMake-up: @111.fairy.222\nProduction: The Lemonader @the.lemonader\nClient: NotRainProof @notrainproof",
+   "thumb": "img/p/nrp-time-machine.jpg",
+   "preview": "video/p/nrp-time-machine-6b121fc4.mp4",
+   "previewAt": 30
+  },
+  {
+   "id": "nrp-panophobia",
+   "title": "“Panophobia” NotRainProof",
+   "cat": "commercial",
+   "file": "video/nrp-panophobia.mp4",
+   "start": 3,
+   "year": 2024,
+   "credits": "Director: SAN @sanpalton\nDOP: David Mogan @davidmogan_\nColor: David Mogan @davidmogan_\nFocus Puller: @alexsoare11\nStarring: Vlad Crudu @_vladcrudu\nMusic: SAN @sanpalton, @tudormonroe\nProps Master: George Nedelea\nGaffer: Adrian Renke\nElectric: Cristian Vranceanu\nCamera: Pack Rental @pack.rental\nProduction: The Lemonader @the.lemonader\nClient: NotRainProof @notrainproof",
+   "thumb": "img/p/nrp-panophobia.jpg",
+   "preview": "video/p/nrp-panophobia-6b121fa2.mp4"
+  },
+  {
    "id": "roxen-favourite-type",
    "title": "Roxen - Favourite Type",
    "cat": "music-video",
@@ -132,15 +155,17 @@
    "year": 2025
   },
   {
-   "id": "irina-rimes-dorul-c-l-tor",
-   "title": "Irina Rimes - Dorul călător",
+   "id": "irina-rimes-sa-joace-fetele",
+   "title": "Irina Rimes - Hora fetelor",
    "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=e1C0wl_Pe5E",
-   "preview": "video/p/irina-rimes-dorul-c-l-tor.mp4",
-   "credits": "Artist: Irina Rimes @irinarimes\nProduction: Loops Production @loopsproduction\nDirector: Ioana M Stan @ioanamstan\nDOP: David Mogan @davidmogan_\nEdit & Color: David Mogan @davidmogan_\n1st AC: Marius Vava\nCamera: Pack Rental @pack.rental\nRental: IQ Rental @iqrental.ro\nMake-Up & Hair: Alex Ifimov @alexifi\nStyling: Anca Staruiala @ankstaruiala\nLabel: Global Records @globalrecords",
-   "published": "2024-08-07",
-   "seconds": 225,
-   "year": 2024
+   "youtube": "https://www.youtube.com/watch?v=ktD7ppGjBq0",
+   "preview": "video/p/irina-rimes-sa-joace-fetele-6b100797.mp4",
+   "previewAt": 85,
+   "thumb": "https://i.ytimg.com/vi/nO-qLur08N0/maxresdefault.jpg",
+   "credits": "Artist: Irina Rimes @irinarimes\nWritten & Directed by: Valentina Rimes\nCo-director: David Mogan @davidmogan_, Irina Rimes @irinarimes, David Goldcher, Iustina Duta\nDOP: David Mogan @davidmogan_\nEdit: David Mogan @davidmogan_, Andra Marta\nExecutive Producer: Liviu Meşină\nCasting Manager: Olga Sokolova\n2nd Camera Operator: Tudor Popa\n1st AC: Adrian Tincu\nCostume: Lilia Ixari\nTransport: Dorin Dominte\nBest Boy: Sergiu Lungu\nEquipment: BRO Rent\nMake-Up & Hair: Alex Ifimov @alexifi\nStyling: Irina Rimes @irinarimes\nLabel: Global Records @globalrecords",
+   "published": "2025-06-24",
+   "seconds": 186,
+   "year": 2025
   },
   {
    "id": "cojo-dac-tiam-feat-aylin",
@@ -177,6 +202,17 @@
    "year": 2026
   },
   {
+   "id": "florianrus-o-sansa",
+   "title": "florianrus - O sansa",
+   "cat": "music-video",
+   "youtube": "https://www.youtube.com/watch?v=oeVikHpZGoU",
+   "credits": "Artist: florianrus @florianrus\nDirector: David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nEdit: David Mogan @davidmogan_\nColor: David Mogan @davidmogan_\nLead Actor: David Mogan @davidmogan_\nLabel: Global Records @globalrecords",
+   "published": "2024-08-02",
+   "seconds": 220,
+   "year": 2024,
+   "preview": "video/p/florianrus-o-sansa-6b121a93.mp4"
+  },
+  {
    "id": "misha-miller-x-alexvelea-bam-bam",
    "title": "Misha Miller x AlexVelea - BAM BAM",
    "cat": "music-video",
@@ -206,19 +242,6 @@
    "published": "2024-05-29",
    "seconds": 200,
    "year": 2024
-  },
-  {
-   "id": "irina-rimes-sa-joace-fetele",
-   "title": "Irina Rimes - Hora fetelor",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=ktD7ppGjBq0",
-   "preview": "video/p/irina-rimes-sa-joace-fetele-6b100797.mp4",
-   "previewAt": 85,
-   "thumb": "https://i.ytimg.com/vi/nO-qLur08N0/maxresdefault.jpg",
-   "credits": "Artist: Irina Rimes @irinarimes\nWritten & Directed by: Valentina Rimes\nCo-director: David Mogan @davidmogan_, Irina Rimes @irinarimes, David Goldcher, Iustina Duta\nDOP: David Mogan @davidmogan_\nEdit: David Mogan @davidmogan_, Andra Marta\nExecutive Producer: Liviu Meşină\nCasting Manager: Olga Sokolova\n2nd Camera Operator: Tudor Popa\n1st AC: Adrian Tincu\nCostume: Lilia Ixari\nTransport: Dorin Dominte\nBest Boy: Sergiu Lungu\nEquipment: BRO Rent\nMake-Up & Hair: Alex Ifimov @alexifi\nStyling: Irina Rimes @irinarimes\nLabel: Global Records @globalrecords",
-   "published": "2025-06-24",
-   "seconds": 186,
-   "year": 2025
   },
   {
    "id": "rares-x-tzanca-uraganu-regele-2",
@@ -265,6 +288,17 @@
    "year": 2022
   },
   {
+   "id": "irina-rimes-dorul-c-l-tor",
+   "title": "Irina Rimes - Dorul călător",
+   "cat": "music-video",
+   "youtube": "https://www.youtube.com/watch?v=e1C0wl_Pe5E",
+   "preview": "video/p/irina-rimes-dorul-c-l-tor.mp4",
+   "credits": "Artist: Irina Rimes @irinarimes\nProduction: Loops Production @loopsproduction\nDirector: Ioana M Stan @ioanamstan\nDOP: David Mogan @davidmogan_\nEdit & Color: David Mogan @davidmogan_\n1st AC: Marius Vava\nCamera: Pack Rental @pack.rental\nRental: IQ Rental @iqrental.ro\nMake-Up & Hair: Alex Ifimov @alexifi\nStyling: Anca Staruiala @ankstaruiala\nLabel: Global Records @globalrecords",
+   "published": "2024-08-07",
+   "seconds": 225,
+   "year": 2024
+  },
+  {
    "id": "misha-miller-bratele-tale",
    "title": "Misha Miller - Bratele Tale",
    "cat": "music-video",
@@ -287,6 +321,18 @@
    "year": 2025
   },
   {
+   "id": "cojo-mai-e-un-pic",
+   "title": "COJO - MAI E UN PIC",
+   "cat": "music-video",
+   "youtube": "https://www.youtube.com/watch?v=81UTOx6TrPU",
+   "credits": "Artist: COJO @cojo10kyu\nDirector: iRonic Distors @ironicdistors\nDOP: David Mogan @davidmogan_\nExecutive Producer: COJO @cojo10kyu\n1st AD: Alin Duruian @alin.duruian\nSet PA: Valentin Cojocaru\nCast: COJO @cojo10kyu, Darisian Luncanu @darisian_stefan, Iankoo @iankoo.ro, Alice Stroescu @alice.stroescu\nCostume Designer: Dragoș Constantine @dragos.constantine\nArt Director: Alexandra Putineanu @alexandra.putineanu\nHair & Make-up: Iulia Maria @iuliaamariaaa\nCostume & Make-up Assistant: Zook @i.am.zook\nEdit: iRonic Distors @ironicdistors\nColourist: Bogdan Jugureanu @bogdan.jugureanu.color\nSpecial Effects: Mihnea Rusu @teoh_mehni, Bogdan Jugureanu @bogdan.jugureanu.color, iRonic Distors @ironicdistors\nBTS: Mihai Costescu @mutatiocaligo\nGaffer & Key Grip: Cristi Vranceanu @cristian.vranceanu\nBest Boy: Lucian Parvu @lucparvu11\nCamera & Lighting: IQ Rental @iqrental.ro\nLabel: Universal Music Romania @universalmusicromania, Raspaparakis Studios",
+   "published": "2024-11-01",
+   "seconds": 403,
+   "year": 2024,
+   "preview": "video/p/cojo-mai-e-un-pic-6b121a7d.mp4",
+   "thumb": "img/p/cojo-mai-e-un-pic.jpg"
+  },
+  {
    "id": "minelli-x-guaynaa-rititi",
    "title": "Minelli x Guaynaa_  - RiTiTi",
    "cat": "music-video",
@@ -295,17 +341,6 @@
    "credits": "Artist: Minelli @minellimusic, Guaynaa @guaynaa\nProduction: Loops Production @loopsproduction\nDirector: Quba @_qwba\n1st AD: Moza Kaliza @mozakaliza\nEdit: Quba @_qwba\nDOP: David Mogan @davidmogan_\nLabel: Global Records @globalrecords",
    "published": "2024-09-05",
    "seconds": 139,
-   "year": 2024
-  },
-  {
-   "id": "bestjobs-live-mai-u-or-s-faci-click-cu-viitorii-t-i-colegi",
-   "title": "Bestjobs LIVE. Mai ușor să faci click cu viitorii tăi colegi!",
-   "cat": "commercial",
-   "youtube": "https://www.youtube.com/watch?v=SgCpIEHoNIU",
-   "preview": "video/p/bestjobs-live-mai-u-or-s-faci-click-cu-viitorii-t-i-colegi.mp4",
-   "credits": "Director: iRonic Distors @ironicdistors\nDOP: David Mogan @davidmogan_\nClient: bestjobs @bestjobs.eu",
-   "published": "2024-02-01",
-   "seconds": 30,
    "year": 2024
   },
   {
@@ -342,17 +377,6 @@
    "year": 2026
   },
   {
-   "id": "noua-unspe-banii",
-   "title": "NOUA UNSPE - BANII",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=KewZ2z1-XxQ",
-   "preview": "video/p/noua-unspe-banii.mp4",
-   "credits": "Artist: NOUA UNSPE @nouaunspe\nDirector: Quba @_qwba, Moza Kaliza @mozakaliza\nDOP: David Mogan @davidmogan_\nEdit: Moza Kaliza @mozakaliza\nColor Grading: Quba @_qwba\nProduction: Loops Production @loopsproduction\nLabel: Global Records @globalrecords",
-   "published": "2024-07-05",
-   "seconds": 120,
-   "year": 2024
-  },
-  {
    "id": "delia-x-oana-matache-jimmy-samurai",
    "title": "Delia x Oana Matache – Jimmy Samurai",
    "cat": "music-video",
@@ -361,6 +385,28 @@
    "credits": "Artist: Delia @delia, Oana Matache\nDirector: SAN @sanpalton\nDOP: David Mogan @davidmogan_\nEdit: SAN @sanpalton\nColor: David Mogan @davidmogan_\nProduction: Luca's Art Film @lucasartfilm\nStyling: Hilke Muslim @hilke.muslim\nMake-Up: Claudiu Burca @claudiu.burca\nHair: George Cozma\nLabel: Global Records @globalrecords, Roka Records @roka.records",
    "published": "2023-11-15",
    "seconds": 154,
+   "year": 2023
+  },
+  {
+   "id": "bestjobs-live-mai-u-or-s-faci-click-cu-viitorii-t-i-colegi",
+   "title": "Bestjobs LIVE. Mai ușor să faci click cu viitorii tăi colegi!",
+   "cat": "commercial",
+   "youtube": "https://www.youtube.com/watch?v=SgCpIEHoNIU",
+   "preview": "video/p/bestjobs-live-mai-u-or-s-faci-click-cu-viitorii-t-i-colegi.mp4",
+   "credits": "Director: iRonic Distors @ironicdistors\nDOP: David Mogan @davidmogan_\nClient: bestjobs @bestjobs.eu",
+   "published": "2024-02-01",
+   "seconds": 30,
+   "year": 2024
+  },
+  {
+   "id": "antonia-x-vescan-x-superliga-campionul-din-tine",
+   "title": "ANTONIA x VESCAN x Superliga - Campionul din tine",
+   "cat": "music-video",
+   "youtube": "https://www.youtube.com/watch?v=E3TJDZW98M8",
+   "preview": "video/p/antonia-x-vescan-x-superliga-campionul-din-tine.mp4",
+   "credits": "Artist: Antonia @antonia, Vescan @vescanofficial\nClient: Superliga\nProduction: Loops Production @loopsproduction\nDirector: David Mogan @davidmogan_, Ioana Stan\nDOP: David Mogan @davidmogan_\nCreative & Script: Ioana Stan\nLabel: Global Records @globalrecords",
+   "published": "2023-07-21",
+   "seconds": 212,
    "year": 2023
   },
   {
@@ -386,6 +432,17 @@
    "year": 2023
   },
   {
+   "id": "noua-unspe-banii",
+   "title": "NOUA UNSPE - BANII",
+   "cat": "music-video",
+   "youtube": "https://www.youtube.com/watch?v=KewZ2z1-XxQ",
+   "preview": "video/p/noua-unspe-banii.mp4",
+   "credits": "Artist: NOUA UNSPE @nouaunspe\nDirector: Quba @_qwba, Moza Kaliza @mozakaliza\nDOP: David Mogan @davidmogan_\nEdit: Moza Kaliza @mozakaliza\nColor Grading: Quba @_qwba\nProduction: Loops Production @loopsproduction\nLabel: Global Records @globalrecords",
+   "published": "2024-07-05",
+   "seconds": 120,
+   "year": 2024
+  },
+  {
    "id": "irina-rimes-cu-surorile",
    "title": "Irina Rimes – Cu Surorile",
    "cat": "music-video",
@@ -408,6 +465,17 @@
    "year": 2025
   },
   {
+   "id": "alex-velea-x-vanilla-de-ce-ma-suni",
+   "title": "Alex Velea x Vanilla - De ce ma suni?",
+   "cat": "music-video",
+   "youtube": "https://www.youtube.com/watch?v=xdlQcjz6Qxs",
+   "credits": "Artist: Alex Velea @iamvelea, Vanilla\nProduction: Loops Production @loopsproduction\nExecutive Producer: Alexandru Toader @alextoaderr\nProducer Assistant: Rares Dumitrescu, Catalin Ceplenschi\n1st AD: Alexandra Paraschiv\nDirector: David Mogan @davidmogan_\nDOP: Ciolpan\nStyling: Irisha\nLight & Grip: Brothers On Set\nGaffer: Claudiu Coman\nCamera Assistant: Dan Isac\nFocus Puller: Victor Acsani @victor_acsani\nScenography: George Nedelea\nCast: Dan Chiriac, Bogdan Busteanu, Adam Chitu, Emine Pisau\nLabel: Golden Boy Society",
+   "published": "2026-11-27",
+   "seconds": 179,
+   "year": 2026,
+   "preview": "video/p/alex-velea-x-vanilla-de-ce-ma-suni-6b121a37.mp4"
+  },
+  {
    "id": "alina-eremia-x-killa-fonic-am-ales",
    "title": "Alina Eremia x Killa Fonic - Am ales",
    "cat": "music-video",
@@ -416,28 +484,6 @@
    "credits": "Artist: Alina Eremia @alinaeremia, Killa Fonic @killafonic\nProduction: Loops Production @loopsproduction\nDirector: David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nEdit: David Mogan @davidmogan_\nMake-Up: Ana Cucuta @anamcucuta\nHair: Sebastian Sârghie @sebastian.sarghie\nStyling: Madalicious @madaliciousss\nVFX: Alexandru Rad @alexandruradd\nLabel: Global Records @globalrecords, KHK",
    "published": "2025-02-06",
    "seconds": 197,
-   "year": 2025
-  },
-  {
-   "id": "antonia-x-vescan-x-superliga-campionul-din-tine",
-   "title": "ANTONIA x VESCAN x Superliga - Campionul din tine",
-   "cat": "music-video",
-   "youtube": "https://www.youtube.com/watch?v=E3TJDZW98M8",
-   "preview": "video/p/antonia-x-vescan-x-superliga-campionul-din-tine.mp4",
-   "credits": "Artist: Antonia @antonia, Vescan @vescanofficial\nClient: Superliga\nProduction: Loops Production @loopsproduction\nDirector: David Mogan @davidmogan_, Ioana Stan\nDOP: David Mogan @davidmogan_\nCreative & Script: Ioana Stan\nLabel: Global Records @globalrecords",
-   "published": "2023-07-21",
-   "seconds": 212,
-   "year": 2023
-  },
-  {
-   "id": "micutzudejun-froolicios",
-   "title": "Micutzudejun froolicios",
-   "cat": "commercial",
-   "youtube": "https://www.youtube.com/watch?v=TcDk2EDWttM",
-   "preview": "video/p/micutzudejun-froolicios.mp4",
-   "credits": "Client: Froo Romania @froo_romania\nAgency: Oxygen @oxygen_comms\nCreative Director: Cosmin Baba\nGroup Creative Director: Denisa Armasu\nArt Director: Anisoara Mina\nCopywriter: Iarina Comanescu\nProduction: Loops Production @loopsproduction\nProducer: Radu Lupu @lupul_radu\nDirector: Alex Cotet @alexcotet\nDOP: David Mogan @davidmogan_\nPhoto: Greenmind Studio @greenmindstudio",
-   "published": "2025-06-05",
-   "seconds": 71,
    "year": 2025
   },
   {
@@ -472,6 +518,28 @@
    "published": "2023-10-20",
    "seconds": 196,
    "year": 2023
+  },
+  {
+   "id": "micutzudejun-froolicios",
+   "title": "Micutzudejun froolicios",
+   "cat": "commercial",
+   "youtube": "https://www.youtube.com/watch?v=TcDk2EDWttM",
+   "preview": "video/p/micutzudejun-froolicios.mp4",
+   "credits": "Client: Froo Romania @froo_romania\nAgency: Oxygen @oxygen_comms\nCreative Director: Cosmin Baba\nGroup Creative Director: Denisa Armasu\nArt Director: Anisoara Mina\nCopywriter: Iarina Comanescu\nProduction: Loops Production @loopsproduction\nProducer: Radu Lupu @lupul_radu\nDirector: Alex Cotet @alexcotet\nDOP: David Mogan @davidmogan_\nPhoto: Greenmind Studio @greenmindstudio",
+   "published": "2025-06-05",
+   "seconds": 71,
+   "year": 2025
+  },
+  {
+   "id": "holy-molly-5-minute",
+   "title": "Holy Molly - 5 minute",
+   "cat": "music-video",
+   "youtube": "https://www.youtube.com/watch?v=RIR4sKWUKdo",
+   "credits": "Artist: Holy Molly @holymolly.guacamolly\nDirector: David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nScript: Holy Molly @holymolly.guacamolly, David Mogan @davidmogan_\nEdit & Color: DMG FILM\nProduction: Bianca Andrei @bianca_andrei24\nLight & Grip: Claudiu Coman\nCamera: Scula Rent\nFocus Puller: Andrea Stanciu\nStyling: Laurențiu Cosmin Matei\nRunner: Alexia Bulete\nLabel: Global Records @globalrecords",
+   "published": "2026-10-22",
+   "seconds": 162,
+   "year": 2026,
+   "preview": "video/p/holy-molly-5-minute-6b121a49.mp4"
   },
   {
    "id": "irina-rimes-neiubita-ta",
@@ -527,6 +595,28 @@
    "published": "2023-04-06",
    "seconds": 136,
    "year": 2023
+  },
+  {
+   "id": "mira-dorul-t-u",
+   "title": "MIRA - Dorul Tău",
+   "cat": "music-video",
+   "youtube": "https://www.youtube.com/watch?v=2v8qeSjlPqM",
+   "credits": "Artist: MIRA\nDirector: Ioana M Stan @ioanamstan\nDOP: David Mogan @davidmogan_\nColor: David Mogan @davidmogan_\nScenography: Ioana M Stan @ioanamstan\nEdit: Ioana M Stan @ioanamstan\nProducer: Nagy Alexandru, Andreea Burciu\nLabel: HaHaHa Production",
+   "published": "2026-01-29",
+   "seconds": 175,
+   "year": 2026,
+   "preview": "video/p/mira-dorul-t-u-6b121a58.mp4"
+  },
+  {
+   "id": "emaa-cum-m-ai-tu",
+   "title": "EMAA - Cum mă ai tu",
+   "cat": "music-video",
+   "youtube": "https://www.youtube.com/watch?v=g8hCcEVSVGE",
+   "credits": "Artist: EMAA @emaasself\nDirector: David Mogan @davidmogan_\nDOP: David Mogan @davidmogan_\nEdit: David Mogan @davidmogan_\nVisual Effects: Alexandru Rad @alexandruradd\nMake-up & Hair: Raluca Crăciun\nStyling: Iulia Sturdza @iuliasturdza\nLabel: Global Records @globalrecords",
+   "published": "2025-09-22",
+   "seconds": 181,
+   "year": 2025,
+   "preview": "video/p/emaa-cum-m-ai-tu-6b121a69.mp4"
   },
   {
    "id": "alina-eremia-x-connect-r-supertare",
@@ -715,5 +805,5 @@
   "killa-fonic-fvck",
   "delia-x-oana-matache-jimmy-samurai"
  ],
- "rev": 27
+ "rev": 47
 }
